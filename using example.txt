@@ -1,0 +1,113 @@
+PS D:\test\New folder\monster images> python train.py --data_dir "." --output_dir "./model_output"
+PS D:\test\New folder\monster images> python recognize.py --image "슬라임\2026-07-10_23h14_39.png"
+Loaded: 48 classes, 574 vectors, backbone=mobilenetv3, threshold=0.5
+
+==================================================
+Image: 슬라임\2026-07-10_23h14_39.png
+Result: 슬라임  (score=1.0000, total=16.0ms, search=0.15ms)
+  1. 슬라임  (1.0000) <--
+  2. 슬라임  (0.9178)
+  3. 슬라임  (0.9130)
+  4. 슬라임  (0.9070)
+  5. 슬라임  (0.8973)
+PS D:\test\New folder\monster images> python recognize.py --image frame_007170_obj_000.png                                
+Loaded: 48 classes, 574 vectors, backbone=mobilenetv3, threshold=0.5
+
+==================================================
+Image: frame_007170_obj_000.png
+Result: 좀비 엘모어 병사  (score=0.8162, total=23.0ms, search=0.30ms)
+  1. 좀비 엘모어 병사  (0.8162) <--
+  2. 좀비 엘모어 장군  (0.7911)
+  3. 좀비 엘모어 병사  (0.7743)
+  4. 좀비 엘모어 장군  (0.7738)
+  5. 좀비 엘모어 병사  (0.7734)
+PS D:\test\New folder\monster images> python recognize.py --image frame_018900_obj_001.png
+Loaded: 48 classes, 574 vectors, backbone=mobilenetv3, threshold=0.5
+
+==================================================
+Image: frame_018900_obj_001.png
+Result: 좀비 엘모어 마법사  (score=0.8539, total=20.7ms, search=0.19ms)
+  1. 좀비 엘모어 마법사  (0.8539) <--
+  2. 좀비 엘모어 마법사  (0.8363)
+  3. 좀비 엘모어 마법사  (0.8087)
+  4. 좀비 엘모어 병사  (0.7901)
+  5. 좀비 엘모어 병사  (0.7698)
+PS D:\test\New folder\monster images> python recognize.py --image frame_000180_obj_001.png
+Loaded: 48 classes, 574 vectors, backbone=mobilenetv3, threshold=0.5
+
+==================================================
+Image: frame_000180_obj_001.png
+Result: 오크 궁수  (score=0.7739, total=22.7ms, search=0.16ms)
+  1. 오크 궁수  (0.7739) <--
+  2. 오크전사  (0.7508)
+  3. 오크 궁수  (0.7477)
+  4. 오크전사  (0.7171)
+  5. 오크전사  (0.7094)
+
+PS D:\test\New folder\monster images> python recognize.py --image_dir record
+Loaded: 48 classes, 574 vectors, backbone=mobilenetv3, threshold=0.5
+
+==================================================
+Image: record\frame_000180_obj_001.png
+Result: 오크 궁수  (score=0.7739, total=20.6ms, search=0.15ms)
+  1. 오크 궁수  (0.7739) <--
+  2. 오크전사  (0.7508)
+  3. 오크 궁수  (0.7477)
+  4. 오크전사  (0.7171)
+  5. 오크전사  (0.7094)
+
+==================================================
+Image: record\frame_007170_obj_000.png
+Result: 좀비 엘모어 병사  (score=0.8162, total=12.5ms, search=0.12ms)
+  1. 좀비 엘모어 병사  (0.8162) <--
+  2. 좀비 엘모어 장군  (0.7911)
+  3. 좀비 엘모어 병사  (0.7743)
+  4. 좀비 엘모어 장군  (0.7738)
+  5. 좀비 엘모어 병사  (0.7734)
+
+==================================================
+Image: record\frame_018900_obj_001.png
+Result: 좀비 엘모어 마법사  (score=0.8539, total=16.0ms, search=0.18ms)
+  1. 좀비 엘모어 마법사  (0.8539) <--
+  2. 좀비 엘모어 마법사  (0.8363)
+  3. 좀비 엘모어 마법사  (0.8087)
+  4. 좀비 엘모어 병사  (0.7901)
+  5. 좀비 엘모어 병사  (0.7698)
+PS D:\test\New folder\monster images> python recognize.py --image_dir record
+Loaded: 48 classes, 574 vectors, backbone=mobilenetv3, threshold=0.5
+
+==================================================
+Image: record\frame_000180_obj_001.png
+Result: 오크 궁수  (score=0.7739, total=14.9ms, search=0.15ms)
+  1. 오크 궁수  (0.7739) <--
+  2. 오크전사  (0.7508)
+  3. 오크 궁수  (0.7477)
+  4. 오크전사  (0.7171)
+  5. 오크전사  (0.7094)
+
+==================================================
+Image: record\frame_007170_obj_000.png
+Result: 좀비 엘모어 병사  (score=0.8162, total=7.5ms, search=0.13ms)
+  1. 좀비 엘모어 병사  (0.8162) <--
+  2. 좀비 엘모어 장군  (0.7911)
+  3. 좀비 엘모어 병사  (0.7743)
+  4. 좀비 엘모어 장군  (0.7738)
+  5. 좀비 엘모어 병사  (0.7734)
+
+==================================================
+Image: record\frame_018900_obj_001.png
+Result: 좀비 엘모어 마법사  (score=0.8539, total=8.8ms, search=0.17ms)
+  1. 좀비 엘모어 마법사  (0.8539) <--
+  2. 좀비 엘모어 마법사  (0.8363)
+  3. 좀비 엘모어 마법사  (0.8087)
+  4. 좀비 엘모어 병사  (0.7901)
+  5. 좀비 엘모어 병사  (0.7698)
+
+==================================================
+Image: record\frame_021120_obj_000.png
+Result: 샤벨 타이거  (score=0.7362, total=12.5ms, search=0.19ms)
+  1. 샤벨 타이거  (0.7362) <--
+  2. 좀비 엘모어 장군  (0.7072)
+  3. 좀비 엘모어 병사  (0.6914)
+  4. 좀비 엘모어 장군  (0.6905)
+  5. 좀비 엘모어 장군  (0.6853)
